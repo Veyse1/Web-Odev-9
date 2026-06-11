@@ -1,14 +1,17 @@
 
-function kareAl(sayi) {
+function kareAl(sayi) 
+{
     let sonuc = sayi * sayi;
     console.log(sayi + "'in karesi: " + sonuc);
     return sonuc;
 }
 kareAl(5);
 
-function faktoriyel(sayi) {
+function faktoriyel(sayi) 
+{
     let carpim = 1;
-    for (let i = 1; i <= sayi; i++) {
+    for (let i = 1; i <= sayi; i++) 
+    {
         carpim *= i;
     }
     console.log(sayi + "! = " + carpim);
@@ -16,7 +19,8 @@ function faktoriyel(sayi) {
 }
 faktoriyel(5);
 
-function ciftMi(sayi) {
+function ciftMi(sayi) 
+{
     let kontrol = sayi % 2 === 0;
     console.log(sayi + " çift sayıdır: " + kontrol);
     return kontrol;
@@ -42,17 +46,20 @@ const enBuyuk = sayilar.reduce((max, curr) => curr > max ? curr : max, sayilar[0
 console.log("4.2 En büyük sayı:", enBuyuk);
 const enKucuk = sayilar.reduce((min, curr) => curr < min ? curr : min, sayilar[0]);
 console.log("4.3 En küçük sayı:", enKucuk);
-const kitap = {
+const kitap = 
+{
     baslik: "Sefiller",
     yazar: "Victor Hugo",
     yil: 1862,
     sayfaSayisi: 1248
 };
 
-for (let ozellik in kitap) {
+for (let ozellik in kitap) 
+{
     console.log(ozellik + ": " + kitap[ozellik]);
 }
-const ogrenci = {
+const ogrenci = 
+{
     ad: "Ayşe",
     soyad: "Demir",
     numara: 2021001234,
@@ -63,23 +70,28 @@ console.log("JSON String:", ogrenciJSON);
 const ogrenciObj = JSON.parse(ogrenciJSON);
 console.log("Öğrenci Adı:", ogrenciObj.ad);
 
-class Kitap {
-    constructor(baslik, yazar, yil, fiyat) {
+class Kitap 
+{
+    constructor(baslik, yazar, yil, fiyat) 
+    {
         this.baslik = baslik;
         this.yazar = yazar;
         this.yil = yil;
         this.fiyat = fiyat;
     }
 
-    bilgiVer() {
+    bilgiVer() 
+    {
         return "Başlık: " + this.baslik + ", Yazar: " + this.yazar + ", Yıl: " + this.yil;
     }
 
-    fiyatGuncelle(yeniFiyat) {
+    fiyatGuncelle(yeniFiyat) 
+    {
         this.fiyat = yeniFiyat;
     }
 
-    indirimUygula(yuzde) {
+    indirimUygula(yuzde) 
+    {
         this.fiyat = this.fiyat - (this.fiyat * yuzde / 100);
     }
 }
@@ -98,9 +110,11 @@ console.log("Suç ve Ceza İndirimli Fiyat:", kitap1.fiyat, "TL");
 console.log("Yüzüklerin Efendisi İndirimli Fiyat:", kitap2.fiyat, "TL");
 console.log("Hayvan Çiftliği İndirimli Fiyat:", kitap3.fiyat, "TL");
 
-for (let i = 1; i <= 5; i++) {
+for (let i = 1; i <= 5; i++) 
+{
     let satir = "";
-    for (let j = 1; j <= i; j++) {
+    for (let j = 1; j <= i; j++) 
+    {
         satir += "* ";
     }
     console.log(satir.trim());
@@ -109,8 +123,10 @@ for (let i = 1; i <= 5; i++) {
 const numbers = [5, 12, 8, 23, 7, 31, 4, 19];
 let sira = 0;
 
-while (sira < numbers.length) {
-    if (numbers[sira] > 20) {
+while (sira < numbers.length) 
+{
+    if (numbers[sira] > 20) 
+    {
         console.log("20'den büyük ilk sayı: " + numbers[sira]);
         break;
     }
